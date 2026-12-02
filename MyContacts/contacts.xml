@@ -18,4 +18,10 @@
 	<phone_number>9876</phone_number>
 	<notes>A few notes.</notes>
 </contact>
+<contact>
+	<first_name>Thomas</first_name>
+	<last_name>Tam</last_name>
+	<phone_number>987654321</phone_number>
+	<notes>New Notes for test</notes>
+</contact>
 </contacts>
