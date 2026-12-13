@@ -24,4 +24,10 @@
 	<phone_number>987654321</phone_number>
 	<notes>New Notes for test</notes>
 </contact>
+<contact>
+	<first_name>Vanessa</first_name>
+	<last_name>Leung</last_name>
+	<phone_number>123456789</phone_number>
+	<notes>New</notes>
+</contact>
 </contacts>
